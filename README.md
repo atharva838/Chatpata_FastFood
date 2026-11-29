@@ -1,0 +1,1 @@
+A modern and responsive website for Chatpata Fast Food, showcasing delicious fast food items with an attractive design and user-friendly interface. Built to provide visitors with a simple and engaging food browsing experience.
